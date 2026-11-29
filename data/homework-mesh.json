@@ -1,13 +1,14 @@
 {
-  "updatedAt": "2026-11-29T04:40:11.415Z",
+  "updatedAt": "2026-11-29T06:25:25.542Z",
   "range": {
     "from": "2026-11-15",
     "to": "2026-12-20"
   },
   "status": {
-    "ok": true,
-    "tokenExp": "2026-11-29T16:40:04.000Z",
-    "source": "mac"
+    "ok": false,
+    "error": "not_configured",
+    "message": "Токен МЭШ не задан",
+    "source": "windows"
   },
   "items": [
     {
