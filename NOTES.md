@@ -19,10 +19,15 @@
 - 29.11 при пробном запуске на сайт на минуту ушёл статус `not_configured` — исправлено,
   без токена программа больше ничего не отправляет.
 
+- **Mac отключён 29.11:** программа удалена (`mac/install.sh --uninstall`, «Программа удалена»).
+  Сон на Mac был запрещён (`SleepDisabled 1`) — возвращён обычный режим:
+  `sudo pmset restoredefaults; sudo pmset -a disablesleep 0` → `SleepDisabled 0`, `sleep 1`.
+  Осталась пометка «sleep prevented by sharingd» (AirDrop/общий доступ) — обычно временная;
+  если Mac не засыпает — выключить лишнее в Настройки → Основные → Общий доступ.
+
 ### Дальше (синхронизация)
-- **Отключить Mac** (если ещё не сделано): в Терминале на Mac
-  `curl -fsSL https://raw.githubusercontent.com/kymorozov/raspisanie/main/mac/install.sh -o /tmp/rs.sh && bash /tmp/rs.sh --uninstall`;
-  ключ GitHub с Mac (github_pat_…) можно отозвать на github.com → Settings → Developer settings.
+- По желанию: отозвать ключ GitHub, выданный Mac (github_pat_…), на github.com →
+  Settings → Developer settings → Fine-grained tokens.
 - Через сутки проверить `%USERPROFILE%\.raspisanie\mesh.log`: токен живёт 12 ч — должен сам
   продлеваться через браузер. Если «вход пропал» — `windows\install.ps1 -Login`.
 - Ноутбук должен быть включён и не спать в 7:40–19:10 (иначе задания обновятся при пробуждении).
