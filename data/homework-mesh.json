@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-29T07:26:01.950Z",
+  "updatedAt": "2026-11-29T08:26:40.296Z",
   "range": {
     "from": "2026-11-15",
     "to": "2026-12-20"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-11-29T16:40:04.000Z",
-    "source": "mac"
+    "tokenExp": "2026-11-29T20:25:30.000Z",
+    "source": "windows"
   },
   "items": [
     {
