@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-29T15:25:12.145Z",
+  "updatedAt": "2026-11-30T14:56:09.982Z",
   "range": {
-    "from": "2026-11-15",
-    "to": "2026-12-20"
+    "from": "2026-11-16",
+    "to": "2026-12-21"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-11-29T20:25:30.000Z",
+    "tokenExp": "2026-12-01T02:56:01.000Z",
     "source": "windows"
   },
   "items": [
@@ -1598,13 +1598,24 @@
       "done": false
     },
     {
+      "id": "m-s-5376643059",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "История",
+      "due": "2026-12-01",
+      "assigned": "2026-11-30",
+      "text": "не задано",
+      "materials": [],
+      "done": false
+    },
+    {
       "id": "m-s-5355136945",
       "src": "mesh",
       "kid": "s",
       "subject": "Русский язык",
       "due": "2026-12-01",
       "assigned": "2026-11-24",
-      "text": "у.",
+      "text": "у.245",
       "materials": [
         {
           "title": "Правописание не с причастиями",
@@ -1635,6 +1646,22 @@
       "materials": [
         {
           "title": "Результаты проектной деятельности",
+          "url": null
+        }
+      ],
+      "done": false
+    },
+    {
+      "id": "m-v-5377821024",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Иностранный (английский) язык",
+      "due": "2026-12-01",
+      "assigned": "2026-11-30",
+      "text": "стр 47 упр 6",
+      "materials": [
+        {
+          "title": "Spotlight 10 Module 2d",
           "url": null
         }
       ],
@@ -1751,13 +1778,29 @@
       "done": false
     },
     {
+      "id": "m-s-5378619081",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "География",
+      "due": "2026-12-04",
+      "assigned": "2026-11-30",
+      "text": "параграф 15, записи в тетрадях, ознакомиться в заданием для контурной карты",
+      "materials": [
+        {
+          "title": "конт карта климат пояса.docx",
+          "url": "https://school.mos.ru/ej/attachments/files/235/461/945/original/%D0%BA%D0%BE%D0%BD%D1%82%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82%20%D0%BF%D0%BE%D1%8F%D1%81%D0%B0.docx"
+        }
+      ],
+      "done": false
+    },
+    {
       "id": "m-s-5355124057",
       "src": "mesh",
       "kid": "s",
       "subject": "Литература",
       "due": "2026-12-04",
       "assigned": "2026-11-24",
-      "text": "с.",
+      "text": "с.165-173 читать + вопросы",
       "materials": [
         {
           "title": "И.С. Тургенев. Рассказ «Хорь и Калиныч». Сопоставление героев. Авторская позиция в рассказе",
@@ -1794,6 +1837,39 @@
       "done": false
     },
     {
+      "id": "m-s-5378625987",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "География",
+      "due": "2026-12-07",
+      "assigned": "2026-11-30",
+      "text": "выполнить контурную карту, подготовиться к самостоятельной работе по теме \"Климат\" (параграфы 12-15)",
+      "materials": [],
+      "done": false
+    },
+    {
+      "id": "m-s-5375184925",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "Литература",
+      "due": "2026-12-07",
+      "assigned": "2026-11-30",
+      "text": "\"Русский язык\" наизусть",
+      "materials": [],
+      "done": false
+    },
+    {
+      "id": "m-s-5375179964",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "Русский язык",
+      "due": "2026-12-07",
+      "assigned": "2026-11-30",
+      "text": "У.",
+      "materials": [],
+      "done": false
+    },
+    {
       "id": "m-v-105776824",
       "src": "mesh",
       "kid": "v",
@@ -1801,6 +1877,17 @@
       "due": "2026-12-07",
       "assigned": "2026-11-30",
       "text": "не задано",
+      "materials": [],
+      "done": false
+    },
+    {
+      "id": "m-s-5375187956",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "Русский язык",
+      "due": "2026-12-08",
+      "assigned": "2026-11-30",
+      "text": "У.",
       "materials": [],
       "done": false
     },
@@ -1818,6 +1905,39 @@
           "url": null
         }
       ],
+      "done": false
+    },
+    {
+      "id": "m-s-5375200795",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "Русский язык",
+      "due": "2026-12-10",
+      "assigned": "2026-11-30",
+      "text": "У.",
+      "materials": [],
+      "done": false
+    },
+    {
+      "id": "m-s-5375191399",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "Литература",
+      "due": "2026-12-11",
+      "assigned": "2026-11-30",
+      "text": "С.",
+      "materials": [],
+      "done": false
+    },
+    {
+      "id": "m-s-5375207918",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "Русский язык",
+      "due": "2026-12-11",
+      "assigned": "2026-11-30",
+      "text": "У.",
+      "materials": [],
       "done": false
     },
     {
@@ -1877,6 +1997,17 @@
       "due": "2026-12-17",
       "assigned": "2026-11-05",
       "text": "Не задано",
+      "materials": [],
+      "done": false
+    },
+    {
+      "id": "m-v-105777024",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Проект. исслед. деят. 10Г",
+      "due": "2026-12-21",
+      "assigned": "2026-11-30",
+      "text": "не задано",
       "materials": [],
       "done": false
     }
