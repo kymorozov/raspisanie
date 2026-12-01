@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T10:53:14.720Z",
+  "updatedAt": "2026-12-01T11:44:42.905Z",
   "items": [
     {
       "id": "p1",
@@ -262,6 +262,19 @@
         "hw/2026-12-03-s-pmx35ggsc-1.jpg"
       ],
       "createdAt": "2026-11-30T10:53:12.061Z"
+    },
+    {
+      "id": "pmx4mqhst",
+      "src": "photo",
+      "kid": "s",
+      "subject": "Алгебра",
+      "due": "2026-12-02",
+      "assigned": "2026-12-01",
+      "text": "",
+      "photos": [
+        "hw/2026-12-02-s-pmx4mqhst-1.jpg"
+      ],
+      "createdAt": "2026-12-01T11:44:39.582Z"
     }
   ]
 }
