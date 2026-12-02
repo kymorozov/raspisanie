@@ -89,8 +89,9 @@ function cdpConnect(url) {
       pending.delete(m.id);
       m.error ? p.reject(new Error(m.error.message)) : p.resolve(m.result);
     };
-    ws.onerror = () => reject(new Error('не удалось подключиться к браузеру'));
-    ws.onopen = () => resolve({
+    const t = setTimeout(() => { try { ws.close(); } catch {} reject(new Error('браузер не дал подключиться')); }, 15000);
+    ws.onerror = () => { clearTimeout(t); reject(new Error('не удалось подключиться к браузеру')); };
+    ws.onopen = () => { clearTimeout(t); resolve({
       send(method, params = {}, sessionId) {
         const i = ++id;
         ws.send(JSON.stringify({ id: i, method, params, ...(sessionId ? { sessionId } : {}) }));
@@ -100,8 +101,13 @@ function cdpConnect(url) {
         });
       },
       close() { try { ws.close(); } catch {} }
-    });
+    }); };
   });
+}
+
+// Закрыть браузер вместе со всеми его процессами (чтобы профиль не остался занят)
+function killTree(pid) {
+  return new Promise(r => execFile('taskkill', ['/T', '/F', '/PID', String(pid)], { windowsHide: true }, () => r()));
 }
 
 function browserArgs(headless) {
@@ -143,11 +149,15 @@ async function browserToken(cfg, before) {
     // Ответа на navigate не ждём: сайт может долго перенаправлять через вход mos.ru
     cdp.send('Page.navigate', { url: 'https://school.mos.ru/diary/schedules/day' }, sessionId).catch(() => {});
 
-    let best = null, bestH = -Infinity, refresh = null, goodSince = 0;
+    let best = null, bestH = -Infinity, refresh = null, goodSince = 0, lastErr = null;
     const deadline = Date.now() + 60000;
     while (Date.now() < deadline) {
       await sleep(2000);
-      const { cookies } = await cdp.send('Storage.getCookies');
+      // Сразу после пробуждения ноутбука браузер иногда отвечает не с первого раза —
+      // не сдаёмся, пробуем до конца отведённой минуты
+      let cookies;
+      try { ({ cookies } = await cdp.send('Storage.getCookies')); }
+      catch (e) { lastErr = e; continue; }
       if (process.env.RS_DEBUG) {
         let h = '?'; try { h = (await cdp.send('Runtime.evaluate', { expression: 'location.href.split("?")[0]', returnByValue: true }, sessionId)).result.value; } catch {}
         log('отладка: ' + h + ' | ' + cookies.filter(c => /mos\.ru$/.test(c.domain)).map(c => c.name + (c.session ? '*' : '')).join(','));
@@ -172,6 +182,7 @@ async function browserToken(cfg, before) {
     try { await cdp.send('Target.closeTarget', { targetId }); } catch {}
 
     if (best && bestH > 0) return { ok: true, token: best, refresh };
+    if (lastErr && !best) return { ok: false, why: 'браузер: ' + lastErr.message };
     if (where && where !== 'school.mos.ru') return { ok: false, why: `вход на school.mos.ru пропал (браузер оказался на ${where}) — запустите установку ещё раз и войдите` };
     return { ok: false, why: 'в браузере нет действующего входа на school.mos.ru' };
   } catch (e) {
@@ -179,8 +190,19 @@ async function browserToken(cfg, before) {
   } finally {
     if (cdp) { try { await cdp.send('Browser.close'); } catch {} cdp.close(); }
     for (let i = 0; i < 20 && !exited; i++) await sleep(250);
-    if (!exited) { try { child.kill(); } catch {} }
+    if (!exited && child.pid) await killTree(child.pid);
   }
+}
+
+// Две попытки: если браузер не ответил, запускаем его заново
+async function browserTokenRetry(cfg, before) {
+  let r = await browserToken(cfg, before);
+  if (!r.ok && /^браузер/.test(r.why)) {
+    log('Браузер: ' + r.why + ' — пробую ещё раз');
+    await sleep(10000);
+    r = await browserToken(cfg, before);
+  }
+  return r;
 }
 
 // --- GitHub ------------------------------------------------------------------
@@ -235,7 +257,7 @@ async function main() {
   if (force) fs.rmSync(forceFile, { force: true });
   const before = hoursLeft(cfg.meshToken);
   if (force || before === null || before < 14) {
-    const r = await browserToken(cfg, before);
+    const r = await browserTokenRetry(cfg, before);
     const got = r.ok ? hoursLeft(r.token) : null;
     if (r.ok && r.refresh) cfg.meshRefresh = r.refresh;
     if (r.ok && got !== null && got > 0 && (before === null || got > before + 0.05)) {
@@ -316,6 +338,13 @@ async function main() {
     notify(`Токен МЭШ истекает через ${Math.max(0, finalLeft).toFixed(0)} ч, продлить не получилось.`);
   }
 }
+
+// Сторож: если программа где-то зависла, записываем это в журнал и выходим сами
+// (иначе через 10 минут её молча закроет Планировщик и в журнале ничего не останется)
+setTimeout(() => {
+  log('Сбой: программа зависла и остановлена сторожем через 7 минут');
+  process.exit(1);
+}, 7 * 60e3).unref();
 
 main().catch(e => {
   log('Сбой: ' + e.message);
