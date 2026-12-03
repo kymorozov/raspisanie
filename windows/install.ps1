@@ -69,13 +69,20 @@ if ($Login -or -not (Test-Path (Join-Path $profileDir 'Local State'))) {
   Start-Process -FilePath $browser -ArgumentList $bargs -Wait
 }
 
-# --- 4. Автозапуск: 7:40, 13:10, 17:10, 19:10 и при входе в Windows -----------
+# --- 4. Автозапуск: 7:40, 13:10, 17:10, 19:10, при входе в Windows и после сна --
 $user = "$env:USERDOMAIN\$env:USERNAME"
 $action = New-ScheduledTaskAction -Execute "$env:WINDIR\System32\conhost.exe" `
   -Argument "--headless `"$node`" `"$App\mesh-win.mjs`""
 $triggers = @('07:40', '13:10', '17:10', '19:10' | ForEach-Object { New-ScheduledTaskTrigger -Daily -At $_ })
 $logon = New-ScheduledTaskTrigger -AtLogOn -User $user
 $logon.Delay = 'PT2M'
+# И через минуту после каждого пробуждения ноутбука (событие Power-Troubleshooter, код 1)
+$evClass = Get-CimClass -ClassName MSFT_TaskEventTrigger -Namespace Root/Microsoft/Windows/TaskScheduler
+$wake = New-CimInstance -CimClass $evClass -ClientOnly
+$wake.Enabled = $true
+$wake.Delay = 'PT1M'
+$wake.Subscription = '<QueryList><Query Id="0" Path="System"><Select Path="System">*[System[Provider[@Name=''Microsoft-Windows-Power-Troubleshooter''] and EventID=1]]</Select></Query></QueryList>'
+$triggers += $wake
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
   -ExecutionTimeLimit (New-TimeSpan -Minutes 10) -MultipleInstances IgnoreNew
 $principal = New-ScheduledTaskPrincipal -UserId $user -LogonType Interactive -RunLevel Limited
