@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:44:42.905Z",
+  "updatedAt": "2026-12-03T09:57:28.703Z",
   "items": [
     {
       "id": "p1",
@@ -275,6 +275,19 @@
         "hw/2026-12-02-s-pmx4mqhst-1.jpg"
       ],
       "createdAt": "2026-12-01T11:44:39.582Z"
+    },
+    {
+      "id": "pmx7dsamd",
+      "src": "photo",
+      "kid": "s",
+      "subject": "Геометрия",
+      "due": "2026-12-07",
+      "assigned": "2026-12-03",
+      "text": "",
+      "photos": [
+        "hw/2026-12-07-s-pmx7dsamd-1.jpg"
+      ],
+      "createdAt": "2026-12-03T09:57:25.573Z"
     }
   ]
 }
