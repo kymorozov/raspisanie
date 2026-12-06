@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-06T04:40:10.928Z",
+  "updatedAt": "2026-12-06T14:10:11.127Z",
   "range": {
     "from": "2026-11-22",
     "to": "2026-12-27"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-06T12:40:04.000Z",
+    "tokenExp": "2026-12-06T22:10:03.000Z",
     "source": "windows"
   },
   "items": [
@@ -1374,6 +1374,17 @@
           "url": null
         }
       ],
+      "done": false
+    },
+    {
+      "id": "m-v-5397919901",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Обществознание",
+      "due": "2026-12-07",
+      "assigned": "2026-12-06",
+      "text": "пар 10",
+      "materials": [],
       "done": false
     },
     {
