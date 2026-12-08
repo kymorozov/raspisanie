@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-08T04:40:12.449Z",
+  "updatedAt": "2026-12-08T14:10:12.353Z",
   "range": {
     "from": "2026-11-24",
     "to": "2026-12-29"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-08T12:40:05.000Z",
+    "tokenExp": "2026-12-08T22:10:04.000Z",
     "source": "windows"
   },
   "items": [
@@ -1503,6 +1503,26 @@
       "done": false
     },
     {
+      "id": "m-s-5405596588",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "История",
+      "due": "2026-12-09",
+      "assigned": "2026-12-08",
+      "text": "пар.20, пересказывать",
+      "materials": [
+        {
+          "title": "Западное направление внешней политики Ивана IV. Ливонская война",
+          "url": null
+        },
+        {
+          "title": "Восточное и южное направления внешней политики Ивана IV",
+          "url": null
+        }
+      ],
+      "done": false
+    },
+    {
       "id": "m-v-5396251145",
       "src": "mesh",
       "kid": "v",
@@ -1516,6 +1536,17 @@
           "url": "https://school.mos.ru/ej/attachments/files/235/820/288/original/scaled_9b680b7f-d227-4ab6-8225-9d13e0661b284898788159071402751.jpg"
         }
       ],
+      "done": false
+    },
+    {
+      "id": "m-v-5406812204",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "История",
+      "due": "2026-12-09",
+      "assigned": "2026-12-08",
+      "text": "пар 3 читать",
+      "materials": [],
       "done": false
     },
     {
@@ -1566,6 +1597,46 @@
         },
         {
           "title": "Задание ЕГЭ № 6. Вариант 3",
+          "url": null
+        }
+      ],
+      "done": false
+    },
+    {
+      "id": "m-s-5406798018",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "Иностранный (английский) язык",
+      "due": "2026-12-10",
+      "assigned": "2026-12-08",
+      "text": "Лексику 4a-4c разделов продолжаем учить.\nSB page 41 прочитать текст, перевести, выписать незнакомые слова, понимать основной смысл. Подготовиться к проектной работе по содержанию текста.",
+      "materials": [
+        {
+          "title": "Must, have to, should – what's the difference?\n\nAll three express obligation or advice, but the strength is different.\n\nMust – s",
+          "url": null
+        },
+        {
+          "title": "Three future tenses: Simple, Continuous, Perfect\n\n1. Future Simple (will + verb)\nUse for: predictions, promises, spontaneous dec",
+          "url": null
+        },
+        {
+          "title": "Present Perfect vs Past Simple\n\nBoth talk about past actions, but they are used differently.\n\nPast Simple – the action is finish",
+          "url": null
+        },
+        {
+          "title": "Школа",
+          "url": null
+        },
+        {
+          "title": "School. Progress check",
+          "url": null
+        },
+        {
+          "title": "Relative pronouns",
+          "url": null
+        },
+        {
+          "title": "Present Simple and Present Continuous",
           "url": null
         }
       ],
