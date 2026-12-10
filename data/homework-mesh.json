@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-10T10:11:04.344Z",
+  "updatedAt": "2026-12-10T14:10:10.556Z",
   "range": {
     "from": "2026-11-26",
     "to": "2026-12-31"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-10T12:40:06.000Z",
+    "tokenExp": "2026-12-10T22:10:04.000Z",
     "source": "windows"
   },
   "items": [
@@ -1464,7 +1464,7 @@
       "subject": "Русский язык",
       "due": "2026-12-11",
       "assigned": "2026-11-30",
-      "text": "У.",
+      "text": "У.271",
       "materials": [],
       "done": false
     },
@@ -1480,6 +1480,22 @@
         {
           "title": "scaled_d014dd9e-fb0f-4895-b08a-522ba266fdff4312625511524959770.jpg",
           "url": "https://school.mos.ru/ej/attachments/files/236/158/052/original/scaled_d014dd9e-fb0f-4895-b08a-522ba266fdff4312625511524959770.jpg"
+        }
+      ],
+      "done": false
+    },
+    {
+      "id": "m-v-5414084465",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Геометрия",
+      "due": "2026-12-11",
+      "assigned": "2026-12-10",
+      "text": "Решить задачи из файла",
+      "materials": [
+        {
+          "title": "scaled_b5ee7548-925c-41e6-bf06-6a4f2860c0113664791104845446432.jpg",
+          "url": "https://school.mos.ru/ej/attachments/files/236/204/608/original/scaled_b5ee7548-925c-41e6-bf06-6a4f2860c0113664791104845446432.jpg"
         }
       ],
       "done": false
