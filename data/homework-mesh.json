@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-12T04:40:11.291Z",
+  "updatedAt": "2026-12-12T14:10:17.370Z",
   "range": {
     "from": "2026-11-28",
     "to": "2027-01-02"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-12T12:40:04.000Z",
+    "tokenExp": "2026-12-12T22:10:11.000Z",
     "source": "windows"
   },
   "items": [
