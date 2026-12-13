@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-12T14:10:17.370Z",
+  "updatedAt": "2026-12-13T04:40:10.475Z",
   "range": {
-    "from": "2026-11-28",
-    "to": "2027-01-02"
+    "from": "2026-11-29",
+    "to": "2027-01-03"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-12T22:10:11.000Z",
+    "tokenExp": "2026-12-13T12:40:04.000Z",
     "source": "windows"
   },
   "items": [
@@ -1333,6 +1333,17 @@
       "done": false
     },
     {
+      "id": "m-v-5419819600",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Обществознание",
+      "due": "2026-12-14",
+      "assigned": "2026-12-12",
+      "text": "пар 10",
+      "materials": [],
+      "done": false
+    },
+    {
       "id": "m-v-105776962",
       "src": "mesh",
       "kid": "v",
@@ -1395,6 +1406,17 @@
           "url": null
         }
       ],
+      "done": false
+    },
+    {
+      "id": "m-v-5419821652",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "История",
+      "due": "2026-12-15",
+      "assigned": "2026-12-12",
+      "text": "пар 4 читать",
+      "materials": [],
       "done": false
     },
     {
