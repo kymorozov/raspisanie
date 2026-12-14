@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-14T10:11:04.810Z",
+  "updatedAt": "2026-12-14T14:10:19.695Z",
   "range": {
     "from": "2026-11-30",
     "to": "2027-01-04"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-14T12:40:04.000Z",
+    "tokenExp": "2026-12-14T22:10:10.000Z",
     "source": "windows"
   },
   "items": [
@@ -1490,6 +1490,17 @@
       "done": false
     },
     {
+      "id": "m-v-5423874002",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Обществознание",
+      "due": "2026-12-16",
+      "assigned": "2026-12-14",
+      "text": "пар 13",
+      "materials": [],
+      "done": false
+    },
+    {
       "id": "m-v-5421883131",
       "src": "mesh",
       "kid": "v",
@@ -1626,13 +1637,29 @@
       "done": false
     },
     {
+      "id": "m-s-5423406196",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "География",
+      "due": "2026-12-18",
+      "assigned": "2026-12-14",
+      "text": "параграф 19, стр. 73 упр. 1",
+      "materials": [
+        {
+          "title": "реки и озера Земли.docx",
+          "url": "https://school.mos.ru/ej/attachments/files/236/397/425/original/%D1%80%D0%B5%D0%BA%D0%B8%20%D0%B8%20%D0%BE%D0%B7%D0%B5%D1%80%D0%B0%20%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.docx"
+        }
+      ],
+      "done": false
+    },
+    {
       "id": "m-s-5410185601",
       "src": "mesh",
       "kid": "s",
       "subject": "Литература",
       "due": "2026-12-18",
       "assigned": "2026-12-09",
-      "text": "с.",
+      "text": "сообщение о Некрасове + \"Русские женщины\" читать",
       "materials": [
         {
           "title": "Л.Н. Толстой. Рассказ «После бала»: система образов",
@@ -1687,6 +1714,17 @@
           "url": null
         }
       ],
+      "done": false
+    },
+    {
+      "id": "m-v-5424733400",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "География",
+      "due": "2026-12-21",
+      "assigned": "2026-12-14",
+      "text": "Не задано",
+      "materials": [],
       "done": false
     },
     {
