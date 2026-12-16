@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-16T10:11:04.326Z",
+  "updatedAt": "2026-12-16T14:10:16.304Z",
   "range": {
     "from": "2026-12-02",
     "to": "2027-01-06"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-16T12:40:12.000Z",
+    "tokenExp": "2026-12-16T22:10:09.000Z",
     "source": "windows"
   },
   "items": [
@@ -1383,6 +1383,22 @@
         {
           "title": "scaled_71907f80-dec5-46d2-a044-945b881069dc1251787196649834430.jpg",
           "url": "https://school.mos.ru/ej/attachments/files/236/156/414/original/scaled_71907f80-dec5-46d2-a044-945b881069dc1251787196649834430.jpg"
+        }
+      ],
+      "done": false
+    },
+    {
+      "id": "m-v-5432218788",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Иностранный (английский) язык",
+      "due": "2026-12-17",
+      "assigned": "2026-12-16",
+      "text": "НЕ ЗАДАНО",
+      "materials": [
+        {
+          "title": "Job. Work. Profession. Vocabulary Test",
+          "url": null
         }
       ],
       "done": false
