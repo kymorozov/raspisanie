@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18T10:11:10.214Z",
+  "updatedAt": "2026-12-18T16:10:13.451Z",
   "range": {
     "from": "2026-12-04",
     "to": "2027-01-08"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-18T12:40:09.000Z",
+    "tokenExp": "2026-12-19T00:10:07.000Z",
     "source": "windows"
   },
   "items": [
@@ -1389,7 +1389,7 @@
       "subject": "Литература",
       "due": "2026-12-21",
       "assigned": "2026-12-14",
-      "text": "с.",
+      "text": "с.214 отвечать на вопросы",
       "materials": [
         {
           "title": "Н.А. Некрасов. Стихотворение «Железная дорога». Идейно-художественное своеобразие",
@@ -1431,6 +1431,22 @@
       "done": false
     },
     {
+      "id": "m-v-5441137149",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Алгебра и начала математического анализа",
+      "due": "2026-12-21",
+      "assigned": "2026-12-18",
+      "text": "Решить из файла 12,16,17",
+      "materials": [
+        {
+          "title": "scaled_0f00cf09-5d17-465a-bf6b-78f08279652c7997868359281660158.jpg",
+          "url": "https://school.mos.ru/ej/attachments/files/236/768/734/original/scaled_0f00cf09-5d17-465a-bf6b-78f08279652c7997868359281660158.jpg"
+        }
+      ],
+      "done": false
+    },
+    {
       "id": "m-v-5424733400",
       "src": "mesh",
       "kid": "v",
@@ -1453,6 +1469,22 @@
       "done": false
     },
     {
+      "id": "m-s-5441343518",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "Иностранный (английский) язык",
+      "due": "2026-12-22",
+      "assigned": "2026-12-18",
+      "text": "Exercise 8, page 47: write and speak a short text about your predictions for the future (8-10 sentences).\nUse: I want to tell you about… \\ I would like to tell you about… (в начале обязательно). \nВ конце: My attitude to our future is positive\\negative\\neutral because… (в конце рассказать о своём отношении и объяснить, почему)\nWe need to tell you text. Пересказ!",
+      "materials": [
+        {
+          "title": "Spotlight 7. Module 5. Grammar",
+          "url": null
+        }
+      ],
+      "done": false
+    },
+    {
       "id": "m-s-5421279625",
       "src": "mesh",
       "kid": "s",
@@ -1464,6 +1496,22 @@
         {
           "title": "Деепричастия совершенного и несовершенного вида",
           "url": null
+        }
+      ],
+      "done": false
+    },
+    {
+      "id": "m-v-5440812692",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Геометрия",
+      "due": "2026-12-23",
+      "assigned": "2026-12-18",
+      "text": "Решить задачи из файла",
+      "materials": [
+        {
+          "title": "scaled_6d122c6e-6308-4ce1-9fa6-e784038856bb7898173630684463289.jpg",
+          "url": "https://school.mos.ru/ej/attachments/files/236/762/598/original/scaled_6d122c6e-6308-4ce1-9fa6-e784038856bb7898173630684463289.jpg"
         }
       ],
       "done": false
@@ -1521,6 +1569,17 @@
       "done": false
     },
     {
+      "id": "m-v-5439958165",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Литература",
+      "due": "2026-12-24",
+      "assigned": "2026-12-18",
+      "text": "Читать роман Достоевского \"Преступление и наказание\". Найти интересные факты из жизни Достоевского.",
+      "materials": [],
+      "done": false
+    },
+    {
       "id": "m-v-107565607",
       "src": "mesh",
       "kid": "v",
@@ -1528,6 +1587,17 @@
       "due": "2026-12-24",
       "assigned": "2026-11-05",
       "text": "Не задано",
+      "materials": [],
+      "done": false
+    },
+    {
+      "id": "m-s-5441045863",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "Биология",
+      "due": "2026-12-25",
+      "assigned": "2026-12-18",
+      "text": "П. 12, тетрадь.",
       "materials": [],
       "done": false
     },
