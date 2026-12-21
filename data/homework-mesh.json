@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-21T10:11:12.037Z",
+  "updatedAt": "2026-12-21T14:10:12.603Z",
   "range": {
     "from": "2026-12-07",
     "to": "2027-01-11"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-21T12:40:04.000Z",
+    "tokenExp": "2026-12-21T18:10:04.000Z",
     "source": "windows"
   },
   "items": [
@@ -1407,6 +1407,26 @@
       "done": false
     },
     {
+      "id": "m-s-5446577388",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "История",
+      "due": "2026-12-22",
+      "assigned": "2026-12-21",
+      "text": "пар.1-2, пересказывать",
+      "materials": [
+        {
+          "title": "Церковь и государство в XVI веке",
+          "url": null
+        },
+        {
+          "title": "Царствование Фёдора Иоанновича",
+          "url": null
+        }
+      ],
+      "done": false
+    },
+    {
       "id": "m-s-5421279625",
       "src": "mesh",
       "kid": "s",
@@ -1440,6 +1460,17 @@
           "url": "https://school.mos.ru/ej/attachments/files/236/846/906/original/scaled_71ee7430-6f00-440a-bd6c-646515165db45393059987481248414.jpg"
         }
       ],
+      "done": false
+    },
+    {
+      "id": "m-v-5445965874",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Иностранный (английский) язык",
+      "due": "2026-12-22",
+      "assigned": "2026-12-21",
+      "text": "https://quizlet.com/ru/1138825476/starlight-10-unit-31-flash-cards/ - учить слова",
+      "materials": [],
       "done": false
     },
     {
@@ -1631,13 +1662,24 @@
       "done": false
     },
     {
+      "id": "m-s-5446310538",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "География",
+      "due": "2026-12-25",
+      "assigned": "2026-12-21",
+      "text": "уметь показывать реки и озера из параграфа 19 на карте, параграф 21",
+      "materials": [],
+      "done": false
+    },
+    {
       "id": "m-s-5421780503",
       "src": "mesh",
       "kid": "s",
       "subject": "Литература",
       "due": "2026-12-25",
       "assigned": "2026-12-14",
-      "text": "с.",
+      "text": "с.215-219 читать, вопросы",
       "materials": [
         {
           "title": "Н.А. Некрасов. Стихотворение «Железная дорога». Идейно-художественное своеобразие",
