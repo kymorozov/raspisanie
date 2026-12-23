@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23T10:10:18.477Z",
+  "updatedAt": "2026-12-23T14:10:15.394Z",
   "range": {
     "from": "2026-12-09",
     "to": "2027-01-13"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-23T14:10:10.000Z",
+    "tokenExp": "2026-12-23T18:10:09.000Z",
     "source": "windows"
   },
   "items": [
@@ -1427,6 +1427,22 @@
       "done": false
     },
     {
+      "id": "m-v-5454361107",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Иностранный (английский) язык",
+      "due": "2026-12-24",
+      "assigned": "2026-12-23",
+      "text": "слова повторять, цдз на оценку",
+      "materials": [
+        {
+          "title": "Travel Time. Final Test",
+          "url": null
+        }
+      ],
+      "done": false
+    },
+    {
       "id": "m-v-5439958165",
       "src": "mesh",
       "kid": "v",
@@ -1530,6 +1546,22 @@
       "done": false
     },
     {
+      "id": "m-s-5453699970",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "История",
+      "due": "2026-12-28",
+      "assigned": "2026-12-23",
+      "text": "пар.1-2. п.1-2, пересказ",
+      "materials": [
+        {
+          "title": "Российское искусство в XVI веке",
+          "url": null
+        }
+      ],
+      "done": false
+    },
+    {
       "id": "m-s-5421783121",
       "src": "mesh",
       "kid": "s",
@@ -1604,6 +1636,26 @@
       "done": false
     },
     {
+      "id": "m-s-5454785891",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "История",
+      "due": "2026-12-29",
+      "assigned": "2026-12-23",
+      "text": "не задано",
+      "materials": [
+        {
+          "title": "Царствование Фёдора Иоанновича",
+          "url": null
+        },
+        {
+          "title": "Церковь и государство в XVI веке",
+          "url": null
+        }
+      ],
+      "done": false
+    },
+    {
       "id": "m-s-5421289653",
       "src": "mesh",
       "kid": "s",
@@ -1614,6 +1666,22 @@
       "materials": [
         {
           "title": "Сочинение по картине \"Мальчишки\"",
+          "url": null
+        }
+      ],
+      "done": false
+    },
+    {
+      "id": "m-s-5454787318",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "История",
+      "due": "2026-12-30",
+      "assigned": "2026-12-23",
+      "text": "не задано",
+      "materials": [
+        {
+          "title": "Российское искусство в XVI веке",
           "url": null
         }
       ],
