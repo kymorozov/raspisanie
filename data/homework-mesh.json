@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T10:10:10.368Z",
+  "updatedAt": "2026-12-25T14:10:10.263Z",
   "range": {
     "from": "2026-12-11",
     "to": "2027-01-15"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-25T14:10:04.000Z",
+    "tokenExp": "2026-12-25T18:10:04.000Z",
     "source": "windows"
   },
   "items": [
@@ -1452,6 +1452,38 @@
       "assigned": "2026-11-30",
       "text": "не задано",
       "materials": [],
+      "done": false
+    },
+    {
+      "id": "m-s-5460634565",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "Иностранный (английский) язык",
+      "due": "2026-12-29",
+      "assigned": "2026-12-25",
+      "text": "Следующая четверть устный зачёт по словам.",
+      "materials": [
+        {
+          "title": "The Fun Starts Here!",
+          "url": null
+        }
+      ],
+      "done": false
+    },
+    {
+      "id": "m-s-5460636196",
+      "src": "mesh",
+      "kid": "s",
+      "subject": "Иностранный (английский) язык",
+      "due": "2026-12-29",
+      "assigned": "2026-12-25",
+      "text": "Следующая четверть устный зачёт по словам.",
+      "materials": [
+        {
+          "title": "The Fun Starts Here!",
+          "url": null
+        }
+      ],
       "done": false
     },
     {
