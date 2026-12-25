@@ -1,117 +1,15 @@
 {
-  "updatedAt": "2026-12-24T14:10:12.180Z",
+  "updatedAt": "2026-12-25T04:40:10.619Z",
   "range": {
-    "from": "2026-12-10",
-    "to": "2027-01-14"
+    "from": "2026-12-11",
+    "to": "2027-01-15"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-24T18:10:05.000Z",
+    "tokenExp": "2026-12-25T08:40:04.000Z",
     "source": "windows"
   },
   "items": [
-    {
-      "id": "m-s-5408761350",
-      "src": "mesh",
-      "kid": "s",
-      "subject": "Геометрия",
-      "due": "2026-12-10",
-      "assigned": "2026-12-09",
-      "text": "Вопросы к зачёту 9-12, оформить.\nЗадачи к зачёту 13, 14, 15.\nВторой том Волчкевича\nчитать стр 6-8, упражнения 3(з), 4.",
-      "materials": [],
-      "done": false
-    },
-    {
-      "id": "m-s-5406798018",
-      "src": "mesh",
-      "kid": "s",
-      "subject": "Иностранный (английский) язык",
-      "due": "2026-12-10",
-      "assigned": "2026-12-08",
-      "text": "Лексику 4a-4c разделов продолжаем учить.\nSB page 41 прочитать текст, перевести, выписать незнакомые слова, понимать основной смысл. Подготовиться к проектной работе по содержанию текста.",
-      "materials": [
-        {
-          "title": "Must, have to, should – what's the difference?\n\nAll three express obligation or advice, but the strength is different.\n\nMust – s",
-          "url": null
-        },
-        {
-          "title": "Three future tenses: Simple, Continuous, Perfect\n\n1. Future Simple (will + verb)\nUse for: predictions, promises, spontaneous dec",
-          "url": null
-        },
-        {
-          "title": "Present Perfect vs Past Simple\n\nBoth talk about past actions, but they are used differently.\n\nPast Simple – the action is finish",
-          "url": null
-        },
-        {
-          "title": "Школа",
-          "url": null
-        },
-        {
-          "title": "School. Progress check",
-          "url": null
-        },
-        {
-          "title": "Relative pronouns",
-          "url": null
-        },
-        {
-          "title": "Present Simple and Present Continuous",
-          "url": null
-        }
-      ],
-      "done": false
-    },
-    {
-      "id": "m-s-5375200795",
-      "src": "mesh",
-      "kid": "s",
-      "subject": "Русский язык",
-      "due": "2026-12-10",
-      "assigned": "2026-11-30",
-      "text": "У.270",
-      "materials": [],
-      "done": false
-    },
-    {
-      "id": "m-v-5409971783",
-      "src": "mesh",
-      "kid": "v",
-      "subject": "Иностранный (английский) язык",
-      "due": "2026-12-10",
-      "assigned": "2026-12-09",
-      "text": "ЦДЗ (оба теста)",
-      "materials": [
-        {
-          "title": "A Fair to go Cuckoo About. Collocations",
-          "url": null
-        },
-        {
-          "title": "A Fair to go Cuckoo About",
-          "url": null
-        }
-      ],
-      "done": false
-    },
-    {
-      "id": "m-v-5395603797",
-      "src": "mesh",
-      "kid": "v",
-      "subject": "Литература",
-      "due": "2026-12-10",
-      "assigned": "2026-12-04",
-      "text": "Иметь тексты произведения Салтыкова-Щедрина \"История одного города\".",
-      "materials": [
-        {
-          "title": "СПО. Сказки М. Е. Салтыкова-Щедрина (1826–1889). Люди и реальность в сказках М.Е. Салтыкова-Щедрина: русская жизнь в иносказания",
-          "url": null
-        },
-        {
-          "title": "СПО. Базовый и расширенный. Сказки М.Е. Салтыкова-Щедрина (1826-1889). Люди и реальность в сказках М.Е. Салтыкова-Щедрина: русская жизнь в иносказаниях",
-          "url": null
-        }
-      ],
-      "done": false
-    },
     {
       "id": "m-s-5393166835",
       "src": "mesh",
@@ -1590,6 +1488,17 @@
           "url": null
         }
       ],
+      "done": false
+    },
+    {
+      "id": "m-v-5458535281",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Биология",
+      "due": "2026-12-29",
+      "assigned": "2026-12-24",
+      "text": "без дз",
+      "materials": [],
       "done": false
     },
     {
