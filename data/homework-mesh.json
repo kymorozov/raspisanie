@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T04:40:10.717Z",
+  "updatedAt": "2026-12-28T10:10:17.222Z",
   "range": {
     "from": "2026-12-14",
     "to": "2027-01-18"
   },
   "status": {
     "ok": true,
-    "tokenExp": "2026-12-28T08:40:04.000Z",
+    "tokenExp": "2026-12-28T14:10:09.000Z",
     "source": "windows"
   },
   "items": [
@@ -1397,6 +1397,22 @@
       "done": false
     },
     {
+      "id": "m-v-5464094270",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Алгебра и начала математического анализа",
+      "due": "2026-12-29",
+      "assigned": "2026-12-28",
+      "text": "Решить задачи из файла",
+      "materials": [
+        {
+          "title": "scaled_5b992ade-cde6-4efb-897f-44beeb99f693758011265690679735.jpg",
+          "url": "https://school.mos.ru/ej/attachments/files/237/217/231/original/scaled_5b992ade-cde6-4efb-897f-44beeb99f693758011265690679735.jpg"
+        }
+      ],
+      "done": false
+    },
+    {
       "id": "m-v-5458535281",
       "src": "mesh",
       "kid": "v",
@@ -1405,6 +1421,22 @@
       "assigned": "2026-12-24",
       "text": "без дз",
       "materials": [],
+      "done": false
+    },
+    {
+      "id": "m-v-5463787520",
+      "src": "mesh",
+      "kid": "v",
+      "subject": "Иностранный (английский) язык",
+      "due": "2026-12-29",
+      "assigned": "2026-12-28",
+      "text": "не задано",
+      "materials": [
+        {
+          "title": "Business English",
+          "url": null
+        }
+      ],
       "done": false
     },
     {
