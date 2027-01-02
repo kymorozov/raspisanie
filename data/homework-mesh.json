@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:10:09.008Z",
+  "updatedAt": "2027-01-02T14:10:16.895Z",
   "range": {
     "from": "2026-12-19",
     "to": "2027-01-23"
@@ -8,7 +8,7 @@
     "ok": false,
     "error": "token_expired",
     "message": "МЭШ отклонил токен (HTTP 401)",
-    "tokenExp": "2027-01-02T14:10:02.000Z",
+    "tokenExp": "2027-01-02T18:10:03.000Z",
     "lastGood": "2027-01-02T04:40:09.412Z",
     "source": "windows"
   },
